@@ -1,0 +1,178 @@
+========================================================================
+HESTON-LSTM VOLATILITY — DATA QUALITY REPORT
+========================================================================
+
+Dataset shape: 3375 rows × 40 columns
+Date range: 2011-03-01 00:00:00 → 2024-12-30 00:00:00
+Target column: target_vol
+
+────────────────────────────────────────────────────────────────────────
+1. MISSING VALUES
+────────────────────────────────────────────────────────────────────────
+                Count   Pct
+garch_vol_1d      232  6.87
+garch_residual    232  6.87
+
+────────────────────────────────────────────────────────────────────────
+2. FEATURE CORRELATIONS WITH 'target_vol'
+────────────────────────────────────────────────────────────────────────
+Feature                         Correlation
+--------------------------------------------
+rv_20                                0.9892 ***
+parkinson_vol                        0.8823 ***
+garman_klass_vol                     0.8411 ***
+garch_vol_1d                         0.8167 ***
+India_VIX                            0.8149 ***
+vol_of_vol                           0.7233 ***
+garch_residual                       0.5914 ***
+atr_14                               0.5183 ***
+return_20d                          -0.3685 **
+rsi_14                              -0.2928
+FII_Flow_20d_MA                     -0.2555
+Volume                               0.2403
+Low                                 -0.1979
+Close                               -0.1942
+Open                                -0.1942
+High                                -0.1907
+month_sin                            0.1279
+days_to_election                     0.1205
+volume_ratio                        -0.1067
+election_proximity                  -0.0905
+Regime_Flag                          0.0865
+month_cos                           -0.0470
+return_5d                           -0.0418
+election_window_30d                 -0.0417
+FII_Flow_5d_MA                      -0.0183
+SIP_Sin                             -0.0135
+DII_Net_Flow                        -0.0109
+days_to_expiry                       0.0107
+FII_Net_Flow                         0.0095
+return                               0.0088
+is_month_start                       0.0073
+is_month_end                         0.0044
+SIP_Cos                             -0.0036
+expiry_proximity                    -0.0028
+FII_DII_Ratio                       -0.0013
+dow_cos                              0.0012
+dow_sin                             -0.0011
+
+*** = |corr| > 0.5, ** = |corr| > 0.3
+
+────────────────────────────────────────────────────────────────────────
+3. VARIANCE INFLATION FACTOR (VIF)
+────────────────────────────────────────────────────────────────────────
+Feature                             VIF
+----------------------------------------
+garch_residual                      inf ⚠ HIGH
+rv_20                               inf ⚠ HIGH
+garch_vol_1d                        inf ⚠ HIGH
+High                           187196.28 ⚠ HIGH
+Close                          147108.30 ⚠ HIGH
+Open                           116705.74 ⚠ HIGH
+Low                            99051.15 ⚠ HIGH
+FII_Net_Flow                   10785.02 ⚠ HIGH
+DII_Net_Flow                    9390.23 ⚠ HIGH
+parkinson_vol                    919.19 ⚠ HIGH
+garman_klass_vol                 654.21 ⚠ HIGH
+FII_DII_Ratio                     72.75 ⚠ HIGH
+rsi_14                            72.53 ⚠ HIGH
+atr_14                            63.60 ⚠ HIGH
+India_VIX                         53.83 ⚠ HIGH
+days_to_expiry                    37.01 ⚠ HIGH
+expiry_proximity                  19.47 ⚠ HIGH
+election_proximity                 8.23
+Regime_Flag                        8.21
+election_window_30d                5.89
+Volume                             5.67
+vol_of_vol                         5.34
+volume_ratio                       4.91
+return                             4.59
+return_20d                         4.45
+FII_Flow_20d_MA                    4.16
+return_5d                          3.95
+SIP_Cos                            3.61
+FII_Flow_5d_MA                     3.55
+is_month_end                       2.72
+is_month_start                     2.59
+SIP_Sin                            1.99
+days_to_election                   1.25
+month_cos                          1.22
+month_sin                          1.20
+dow_cos                            1.11
+dow_sin                            1.05
+
+⚠ VIF > 10 suggests multicollinearity — consider dropping or combining
+
+────────────────────────────────────────────────────────────────────────
+4. DISTRIBUTION STATISTICS
+────────────────────────────────────────────────────────────────────────
+                            mean          std        min           max     skew  kurtosis
+Open                  11432.4160    5418.6461  4623.1499  2.624825e+04   0.8428   -0.2817
+High                  11487.0129    5438.0532  4623.1499  2.627735e+04   0.8434   -0.2811
+Low                   11359.4321    5391.6335  4531.1499  2.615140e+04   0.8447   -0.2766
+Close                 11424.5334    5415.8293  4544.2002  2.621605e+04   0.8436   -0.2812
+Volume               256050.4296  202704.8269     0.0000  1.811000e+06   1.5831    4.6370
+return                    0.0004       0.0106    -0.1390  8.400000e-02  -0.9902   14.8160
+rv_20                     0.0094       0.0049     0.0032  5.700000e-02   4.4585   32.9270
+target_vol                0.0094       0.0049     0.0032  5.700000e-02   4.4619   32.9652
+Regime_Flag               0.3621       0.4807     0.0000  1.000000e+00   0.5742   -1.6713
+SIP_Sin                   0.0038       0.7167    -0.9987  9.987000e-01  -0.0035   -1.5378
+SIP_Cos                  -0.0222       0.6973    -0.9949  1.000000e+00   0.0379   -1.4832
+India_VIX                17.7603       6.1767    10.1400  8.361000e+01   3.3796   21.7463
+days_to_election         -0.1932     108.0728  -289.0000  2.880000e+02  -0.0093   -0.1243
+election_proximity        0.2043       0.2532     0.0001  1.000000e+00   1.4314    1.0810
+election_window_30d       0.2157       0.4114     0.0000  1.000000e+00   1.3830   -0.0873
+dow_sin                   0.0024       0.7074    -0.9511  9.511000e-01  -0.0037   -1.5022
+dow_cos                  -0.0025       0.7070    -0.8090  1.000000e+00   0.0049   -1.5012
+month_sin                -0.0165       0.7020    -1.0000  1.000000e+00   0.0384   -1.4763
+month_cos                -0.0168       0.7120    -1.0000  1.000000e+00   0.0404   -1.5051
+is_month_start            0.1476       0.3547     0.0000  1.000000e+00   1.9884    1.9549
+is_month_end              0.1476       0.3547     0.0000  1.000000e+00   1.9884    1.9549
+days_to_expiry           14.2501       9.0795     0.0000  3.400000e+01   0.1344   -0.9971
+expiry_proximity          0.2655       0.2917     0.0078  1.000000e+00   1.2592    0.3454
+garman_klass_vol          0.0077       0.0038     0.0036  4.160000e-02   4.4940   29.9316
+parkinson_vol             0.0078       0.0037     0.0035  4.180000e-02   4.2720   29.0739
+rsi_14                   54.5932      12.5485    12.9681  8.556550e+01  -0.1642   -0.4989
+atr_14                  141.9419      78.6534    47.4030  6.909720e+02   1.9260    6.2310
+volume_ratio              0.8855       0.5914     0.0000  2.000000e+01  11.4918  344.2994
+return_5d                 0.0022       0.0238    -0.2110  1.017000e-01  -0.9170    6.7330
+return_20d                0.0088       0.0488    -0.4621  1.847000e-01  -1.7532   11.2778
+vol_of_vol                0.0012       0.0014     0.0001  1.510000e-02   5.5298   40.2553
+FII_Net_Flow              0.2970       3.8282    -5.6537  5.387300e+00  -0.1682   -1.7190
+DII_Net_Flow             -0.2566       3.3607    -4.8796  5.145200e+00   0.1692   -1.6686
+FII_DII_Ratio             0.0425       0.5377    -0.6227  6.242000e-01  -0.1601   -1.9722
+FII_Flow_5d_MA            0.2987       1.6985    -5.2824  4.655900e+00  -0.2418   -0.2061
+FII_Flow_20d_MA           0.2990       0.8341    -3.0632  2.745400e+00  -0.3640    0.1149
+garch_vol_1d              0.0097       0.0040     0.0059  3.740000e-02   4.3079   24.9002
+garch_residual           -0.0005       0.0027    -0.0182  2.230000e-02   1.5919   13.9404
+
+────────────────────────────────────────────────────────────────────────
+5. PROXY FLAG STATISTICS
+────────────────────────────────────────────────────────────────────────
+fii_dii_is_proxy: 3375 / 3375 (100.0%) proxy rows
+
+────────────────────────────────────────────────────────────────────────
+6. FEATURE CATEGORIES (for ablation study)
+────────────────────────────────────────────────────────────────────────
+
+OHLCV / Base: 7 / 7 features present
+  Present: Open, High, Low, Close, Volume, return, rv_20
+
+Exogenous (paper's novel claim): 10 / 10 features present
+  Present: FII_Net_Flow, DII_Net_Flow, FII_DII_Ratio, FII_Flow_5d_MA, FII_Flow_20d_MA, election_proximity, days_to_election, election_window_30d, SIP_Sin, SIP_Cos
+
+Technical (ablation group 4): 8 / 8 features present
+  Present: garman_klass_vol, parkinson_vol, rsi_14, atr_14, volume_ratio, return_5d, return_20d, vol_of_vol
+
+Calendar: 8 / 8 features present
+  Present: dow_sin, dow_cos, month_sin, month_cos, is_month_start, is_month_end, days_to_expiry, expiry_proximity
+
+GARCH: 2 / 2 features present
+  Present: garch_vol_1d, garch_residual
+
+Market regime: 2 / 2 features present
+  Present: India_VIX, Regime_Flag
+
+========================================================================
+END OF REPORT
+========================================================================

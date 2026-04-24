@@ -1,0 +1,164 @@
+{
+  "Open": {
+    "mean": 11432.416018663194,
+    "std": 5418.6460969739355,
+    "expanding_final_mean": 11432.416018663194,
+    "expanding_final_std": 5418.646096973934
+  },
+  "High": {
+    "mean": 11487.012862413194,
+    "std": 5438.053174257618,
+    "expanding_final_mean": 11487.012862413194,
+    "expanding_final_std": 5438.053174257624
+  },
+  "Low": {
+    "mean": 11359.432052083333,
+    "std": 5391.6334680668,
+    "expanding_final_mean": 11359.432052083333,
+    "expanding_final_std": 5391.633468066811
+  },
+  "Close": {
+    "mean": 11424.533366174768,
+    "std": 5415.8293083975905,
+    "expanding_final_mean": 11424.533366174768,
+    "expanding_final_std": 5415.829308397598
+  },
+  "Volume": {
+    "mean": 256050.42962962962,
+    "std": 202704.82693643603,
+    "expanding_final_mean": 256050.42962962962,
+    "expanding_final_std": 202704.82693643618
+  },
+  "return": {
+    "mean": 0.00043568341099841805,
+    "std": 0.010603035491093765,
+    "expanding_final_mean": 0.00043568341099841805,
+    "expanding_final_std": 0.010603035491093777
+  },
+  "rv_20": {
+    "mean": 0.009399522850686574,
+    "std": 0.004905186739667402,
+    "expanding_final_mean": 0.009399522850686574,
+    "expanding_final_std": 0.004905186739667402
+  },
+  "India_VIX": {
+    "mean": 17.760260734840674,
+    "std": 6.176693900831827,
+    "expanding_final_mean": 17.760260734840674,
+    "expanding_final_std": 6.176693900831836
+  },
+  "days_to_election": {
+    "mean": -0.19318518518518518,
+    "std": 108.0727680318176,
+    "expanding_final_mean": -0.19318518518518518,
+    "expanding_final_std": 108.07276803181765
+  },
+  "election_proximity": {
+    "mean": 0.20428755008172347,
+    "std": 0.25321923411349484,
+    "expanding_final_mean": 0.20428755008172347,
+    "expanding_final_std": 0.2532192341134948
+  },
+  "days_to_expiry": {
+    "mean": 14.250074074074075,
+    "std": 9.079523159649073,
+    "expanding_final_mean": 14.250074074074075,
+    "expanding_final_std": 9.079523159649074
+  },
+  "expiry_proximity": {
+    "mean": 0.26550279101675617,
+    "std": 0.29168906864514027,
+    "expanding_final_mean": 0.26550279101675617,
+    "expanding_final_std": 0.29168906864514027
+  },
+  "garman_klass_vol": {
+    "mean": 0.0077065959805365965,
+    "std": 0.00377586647118226,
+    "expanding_final_mean": 0.0077065959805365965,
+    "expanding_final_std": 0.0037758664711822596
+  },
+  "parkinson_vol": {
+    "mean": 0.007802160835442585,
+    "std": 0.00371781150219147,
+    "expanding_final_mean": 0.007802160835442585,
+    "expanding_final_std": 0.0037178115021914713
+  },
+  "rsi_14": {
+    "mean": 54.59320800477078,
+    "std": 12.548499448316353,
+    "expanding_final_mean": 54.593208004770794,
+    "expanding_final_std": 12.548499448316358
+  },
+  "atr_14": {
+    "mean": 141.94185394448277,
+    "std": 78.65340610859609,
+    "expanding_final_mean": 141.94185394448277,
+    "expanding_final_std": 78.65340610859613
+  },
+  "volume_ratio": {
+    "mean": 0.8854671289963094,
+    "std": 0.5913672924934636,
+    "expanding_final_mean": 0.8854671289963094,
+    "expanding_final_std": 0.5913672924934641
+  },
+  "return_5d": {
+    "mean": 0.0021766442360980913,
+    "std": 0.023830170336604894,
+    "expanding_final_mean": 0.0021766442360980917,
+    "expanding_final_std": 0.023830170336604905
+  },
+  "return_20d": {
+    "mean": 0.00879130015160582,
+    "std": 0.04876389124200751,
+    "expanding_final_mean": 0.00879130015160582,
+    "expanding_final_std": 0.04876389124200754
+  },
+  "vol_of_vol": {
+    "mean": 0.001176073847368121,
+    "std": 0.0013577863423837662,
+    "expanding_final_mean": 0.001176073847368121,
+    "expanding_final_std": 0.0013577863423837665
+  },
+  "FII_Net_Flow": {
+    "mean": 0.2969669585597728,
+    "std": 3.8281864654867297,
+    "expanding_final_mean": 0.2969669585597728,
+    "expanding_final_std": 3.8281864654867297
+  },
+  "DII_Net_Flow": {
+    "mean": -0.25659183220820353,
+    "std": 3.3607134290670078,
+    "expanding_final_mean": -0.25659183220820353,
+    "expanding_final_std": 3.3607134290670064
+  },
+  "FII_DII_Ratio": {
+    "mean": 0.04254939561397999,
+    "std": 0.5377097186955706,
+    "expanding_final_mean": 0.04254939561397999,
+    "expanding_final_std": 0.5377097186955714
+  },
+  "FII_Flow_5d_MA": {
+    "mean": 0.2986938815091197,
+    "std": 1.6984766121111048,
+    "expanding_final_mean": 0.2986938815091197,
+    "expanding_final_std": 1.6984766121111057
+  },
+  "FII_Flow_20d_MA": {
+    "mean": 0.2989816923078595,
+    "std": 0.8341401142745948,
+    "expanding_final_mean": 0.2989816923078595,
+    "expanding_final_std": 0.834140114274594
+  },
+  "garch_vol_1d": {
+    "mean": 0.009661754353619798,
+    "std": 0.003990379288173743,
+    "expanding_final_mean": 0.0096617543536198,
+    "expanding_final_std": 0.003990379288173746
+  },
+  "garch_residual": {
+    "mean": -0.0005254112629402026,
+    "std": 0.00273446268497847,
+    "expanding_final_mean": -0.0005254112629402026,
+    "expanding_final_std": 0.002734462684978471
+  }
+}
